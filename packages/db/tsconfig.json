@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.options.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "emitDeclarationOnly": true,
+    "outDir": "./.declarations"
+  },
+  "include": ["src/**/*.ts", "drizzle.config.ts"],
+  "references": []
+}

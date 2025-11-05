@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.options.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "noEmit": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+
+    // Overriding default for tanstack start as recommended
+    // https://tanstack.com/start/latest/docs/framework/react/build-from-scratch
+    "verbatimModuleSyntax": false
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "references": [{ "path": "../../packages/authentication" }]
+}

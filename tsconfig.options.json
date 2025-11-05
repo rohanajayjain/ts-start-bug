@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    // Base options
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "target": "ES2022",
+    "allowJs": false,
+    "checkJs": false,
+    "resolveJsonModule": true,
+    "moduleDetection": "force",
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "lib": ["ES2022"],
+
+    /* NOT transpiling with TypeScript: */
+    "module": "preserve",
+
+    // Strictness
+    "strict": true,
+    "allowUnusedLabels": false,
+    "allowUnreachableCode": false,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": false,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedParameters": false,
+    "forceConsistentCasingInFileNames": true,
+
+    // Commenting this out because it conflicts with better-auth currently. Can re-enable when it's fixed in better-auth
+    // "exactOptionalPropertyTypes": true,
+
+    // For monorepo
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "incremental": true,
+    "noEmitOnError": true
+  }
+}
